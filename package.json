@@ -5,7 +5,7 @@
   "main": "dist/server.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "tsx src/calculations/sacs.test.ts",
     "dev": "tsx watch src/server.ts",
     "start": "tsx src/server.ts",
     "build": "tsc",
@@ -22,8 +22,7 @@
   },
   "homepage": "https://github.com/CristianPeralta/aw-client-report-portal#readme",
   "dependencies": {
-    "dotenv": "^17.4.2",
-    "express": "^5.2.1",
+    "express": "5.2.1",
     "puppeteer": "25.1.0"
   },
   "devDependencies": {
